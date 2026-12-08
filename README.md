@@ -11,7 +11,7 @@ ISO CD UEFI : émulation Linux (Debian 13 via lsx) sur XNU, hors ligne.
 
 SHA-256 dans les notes de chaque release.
 
-**Login (v4)** : au démarrage, la console affiche l'identifiant `root` et un mot de passe tiré au hasard (valable jusqu'au prochain démarrage), puis demande la connexion. Le même mot de passe sert pour le SSH. Aucun mot de passe fixe.
+**Login (v4)** : au démarrage, la console affiche l'identifiant `root` et un mot de passe tiré au hasard (valable jusqu'au prochain démarrage), puis demande la connexion. Le même mot de passe sert pour le SSH. 
 
 
 Captures : dossier [`captures/`](captures).
