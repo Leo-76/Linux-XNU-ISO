@@ -14,4 +14,6 @@ SHA-256 dans les notes de chaque release.
 
 **Testé** : QEMU (UEFI, 4 Go, 1 CPU) ; Parallels pour v1 et v2. Rien sur machine réelle.
 
+Captures : dossier [`captures/`](captures) (01 dash, 02 bash, 03 login).
+
 ![émulation](captures/02-emulation-bash-qemu.png)
