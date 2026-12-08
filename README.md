@@ -15,11 +15,11 @@ ISO CD bootable (UEFI) qui lance, au démarrage, une **émulation Linux minimale
 
 ## Testé
 - **v1 (dash)** : QEMU (UEFI/edk2, hvf, 4 Go, 1 CPU, sans réseau), 3 démarrages de suite, mêmes lignes à chaque fois ; Parallels (VM « OS X (7) ») : démarre et affiche la même sortie.
-- **v2 (bash)** : QEMU (mêmes réglages), 3 démarrages de suite, **14 lignes identiques à chaque fois**. **Pas testée sous Parallels.**
+- **v2 (bash)** : QEMU (mêmes réglages), 3 démarrages de suite, **14 lignes identiques à chaque fois** ; Parallels (VM « OS X (7) », 4 Go, 2 CPU, 1 démarrage) : démarre et affiche la même sortie.
 - Captures ci-dessous (réelles, QEMU).
 
 ## Non testé
-PC ou Mac réel, autre machine que celle de construction ; v2 sous Parallels. « Reproductible » ne vaut que pour ces sorties, sur les hyperviseurs indiqués.
+PC ou Mac réel, autre machine que celle de construction ; un seul démarrage sous Parallels pour chaque version. « Reproductible » ne vaut que pour ces sorties, sur les hyperviseurs indiqués.
 
 ![émulation dash](captures/01-emulation-linux-qemu.png)
 
