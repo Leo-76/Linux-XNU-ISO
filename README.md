@@ -6,7 +6,7 @@ ISO CD UEFI : émulation Linux (Debian 13 via lsx) sur XNU, hors ligne.
 |---|---|---|
 | `v1` | `emulation-linux-xnu.iso` | dash |
 | `v2` | `emulation-bash-xnu.iso` | bash |
-| `v3` | `emulation-bash-login-xnu.iso` | mot de passe fixe |
+| `v3` | `emulation-bash-login-xnu.iso` | mot de passe  |
 | `v4` | `emulation-bash-login-v4.iso` | bash + login, mot de passe aléatoire |
 
 SHA-256 dans les notes de chaque release.
